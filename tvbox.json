@@ -4,8 +4,7 @@
 "logo":"https://q2.qlogo.cn/headimg_dl?dst_uin=524187805&spec=100",
 "lives":[
 {"name":"初秋语","type":0,"url":"./listx.txt"},
-{"name":"atsushi","type":0,"url":"https://fongmi.cachefly.net/atsushi444/iptv-epg/main/Adult.m3u"},
-{"name":"小武哥","type":0,"url":"https://raw.githubusercontent.com/xfcjp/xfcjp.github.io/master/me.txt"},
+{"name":"atsushi","type":0,"url":"https://raw.githubusercontent.com/atsushi444/iptv/refs/heads/main/adult.m3u"},
 {"name":"AV","type":0,"url":"./livex.m3u"}
 ],
 "wallpaper":"https://liu.chuqiuyu.workers.dev",
