@@ -7,10 +7,9 @@
 {"name":"atsushi","type":0,"url":"https://raw.githubusercontent.com/atsushi444/iptv/refs/heads/main/adult.m3u"},
 {"name":"AV","type":0,"url":"./livex.m3u"}
 ],
-"wallpaper":"https://liu.chuqiuyu.workers.dev",
 "wallpaper":"https://cdn.seovx.com/?mom=302",      
 "wallpaper":"https://api.mtyqx.cn/xjjapi/random.php",    
-"wallpaper":"http://api.btstu.cn/sjbz/?lx=meizi",
+
 
 "sites":[  
 {"key":"如意资源","name":"如意资源","type":1,"api":"https://cj.rycjapi.com/api.php/provide/vod/","searchable":1,"quickSearch":1},
