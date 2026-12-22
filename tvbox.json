@@ -3,13 +3,13 @@
 #"spider": "./jar/custom_spider.jar;md5;8d592f6d2d1434ea5ec8506b56265485",
 "logo":"https://q2.qlogo.cn/headimg_dl?dst_uin=524187805&spec=100",
 "lives":[
-#{"name":"初秋语","type":0,"url":"./listx.txt"},
+{"name":"初秋语","type":0,"url":"./listx.txt"},
 {"name":"xxx","type":0,"url":"https://raw.githubusercontent.com/atsushi444/iptv/refs/heads/main/xxx.m3u"},
 {"name":"ttt","type":0,"url":"https://raw.githubusercontent.com/atsushi444/iptv/refs/heads/main/ttt.m3u"},
 {"name":"russian","type":0,"url":"https://raw.githubusercontent.com/atsushi444/iptv/refs/heads/main/0108.m3u"},
 {"name":"nonload","type":0,"url":"https://raw.githubusercontent.com/atsushi444/iptv/refs/heads/main/nonload.m3u"},
 {"name":"atsushi","type":0,"url":"https://raw.githubusercontent.com/atsushi444/iptv/refs/heads/main/adult.m3u"},
-#{"name":"AV","type":0,"url":"./livex.m3u"}
+{"name":"AV","type":0,"url":"./livex.m3u"}
 ],
 "wallpaper":"https://cdn.seovx.com/?mom=302",      
 "wallpaper":"https://api.mtyqx.cn/xjjapi/random.php",    
