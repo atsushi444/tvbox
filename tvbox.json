@@ -4,6 +4,7 @@
 "logo":"https://q2.qlogo.cn/headimg_dl?dst_uin=524187805&spec=100",
 "lives":[
 {"name":"初秋语","type":0,"url":"./listx.txt"},
+{"name":"TV","type":0,"url":"https://raw.githubusercontent.com/atsushi444/iptv/refs/heads/main/tv.m3u"},
 {"name":"xxx","type":0,"url":"https://raw.githubusercontent.com/atsushi444/iptv/refs/heads/main/xxx.m3u"},
 {"name":"ttt","type":0,"url":"https://raw.githubusercontent.com/atsushi444/iptv/refs/heads/main/ttt.m3u"},
 {"name":"russian","type":0,"url":"https://raw.githubusercontent.com/atsushi444/iptv/refs/heads/main/0108.m3u"},
